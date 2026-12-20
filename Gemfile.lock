@@ -1,6 +1,6 @@
 GIT
   remote: https://github.com/rails/rails
-  revision: 648eaebc49c011f72f13cbf6cd4eaf04b8521452
+  revision: 7246f81a9513af705fca5f137f546f28946db1d1
   branch: main
   specs:
     actioncable (8.2.0.alpha)
@@ -252,7 +252,7 @@ GEM
     slim (5.2.2)
       temple (~> 0.10.0)
       tilt (>= 2.1.0)
-    spektr (1.1.0)
+    spektr (1.2.0)
       erubi
       haml
       pastel
@@ -414,7 +414,7 @@ CHECKSUMS
   sexp_processor (4.17.6) sha256=3c5d0e9db06377abde06db51dbacb14ce239ed0bd038ae515bc42c81602c6c1f
   simplecov (1.3.2) sha256=2a22ec1759f1b8db60881a2e038758956fc69ef93ed669be0bde0678de6d0e85
   slim (5.2.2) sha256=d1b5a575fcfa904a5eb66ec0a8f48a2363c7b9c57d50debb42dbab31524ef5e3
-  spektr (1.1.0) sha256=b88377083b19956acf1232b844ca9754041780bbe3c17aaba38911e4d3149191
+  spektr (1.2.0) sha256=f5cab5154438ecf1c6ca773c773d67a5bce6178cc58a13867ab4293cd89dc2b2
   sqlite3 (2.10.2) sha256=f1ea68cd3287f8a49f39a088ac9e4bd0ef4e7f394c3d4a60dd4c7e44b0566964
   standard (1.57.0) sha256=4a65ea92421fbaf77fb54da91e16093cf79b335b8f62c35aaa3dd714c8592858
   standard-custom (1.0.2) sha256=424adc84179a074f1a2a309bb9cf7cd6bfdb2b6541f20c6bf9436c0ba22a652b
