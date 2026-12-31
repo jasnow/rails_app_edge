@@ -1,6 +1,6 @@
 GIT
   remote: https://github.com/rails/rails
-  revision: 52ba961d1ad1c7122d3d9367059a3a05e751e399
+  revision: 94d5c00a165769dd0676f047b8bf70fd198725d6
   branch: main
   specs:
     actioncable (8.2.0.alpha)
@@ -122,7 +122,7 @@ GEM
     ffi (1.17.4)
     globalid (1.5.0)
       activesupport (>= 6.1)
-    haml (7.5.2)
+    haml (7.6.0)
       prism (>= 1.1.0)
       temple (>= 0.8.2)
       thor
@@ -369,7 +369,7 @@ CHECKSUMS
   erubi (1.13.1) sha256=a082103b0885dbc5ecf1172fede897f9ebdb745a4b97a5e8dc63953db1ee4ad9
   ffi (1.17.4) sha256=bcd1642e06f0d16fc9e09ac6d49c3a7298b9789bcb58127302f934e437d60acf
   globalid (1.5.0) sha256=2b38ddb12f0765feba4a38b71032d8917ee341aaec0931f5d362eb5b192de4a3
-  haml (7.5.2) sha256=fcef494c3c5f173f5b38338b1ade7e65b1de37194919b901f047cac76f370d42
+  haml (7.6.0) sha256=9fbba5e684f684dfc80fa4f109d65436e52e1d97bf6de18cad7c2967d1304ce9
   herb (0.12.0) sha256=d342f7c26d4cb09c1a498236f44b480de7549e0b33820a66ce9095360c821bc6
   herb (0.12.0-arm64-darwin) sha256=a706fa78ebd162c54b5597ea11487427951b6f95f1a470d59210c80eb0e22ef0
   herb (0.12.0-x86_64-darwin) sha256=37db06f3ea596de26729540173c27b22b668a14841c19f06661fdd6d24df0ac1
