@@ -1,6 +1,6 @@
 GIT
   remote: https://github.com/rails/rails
-  revision: 94d5c00a165769dd0676f047b8bf70fd198725d6
+  revision: e0ab9a5c5961f05cf576670078cf138cebaa9cbb
   branch: main
   specs:
     actioncable (8.2.0.alpha)
@@ -156,7 +156,7 @@ GEM
       net-imap
       net-pop
       net-smtp
-    marcel (2.1.0)
+    marcel (2.2.0)
     mini_mime (1.1.5)
     mini_portile2 (2.8.9)
     minitest (6.1.0)
@@ -228,7 +228,7 @@ GEM
       prism (>= 1.6.0)
       rbs (>= 4.0.0)
       tsort
-    regexp_parser (2.14.1)
+    regexp_parser (2.14.2)
     reline (0.8.0)
       io-console (~> 0.9)
     rubocop (1.91.0)
@@ -384,7 +384,7 @@ CHECKSUMS
   logger (1.7.0) sha256=196edec7cc44b66cfb40f9755ce11b392f21f7967696af15d274dde7edff0203
   loofah (2.25.3) sha256=545f14eef0cc2a7de80df560530d593232b7c07e515c5c4e37532d9cb5b0185c
   mail (2.9.1) sha256=06574eca475253d6c18145dd70af80d0eb970182d55053497c5f4d797ea160e8
-  marcel (2.1.0) sha256=f8b0327111dc7e516331eeefe052e981ce50e2bd826c1042a53cdf047fcc3512
+  marcel (2.2.0) sha256=81ea019b2e23180965c1519b7b171149797d85c12945fac850ab89cc51b2644f
   mini_mime (1.1.5) sha256=8681b7e2e4215f2a159f9400b5816d85e9d8c6c6b491e96a12797e798f8bccef
   mini_portile2 (2.8.9) sha256=0cd7c7f824e010c072e33f68bc02d85a00aeb6fce05bb4819c03dfd3c140c289
   minitest (6.1.0) sha256=ff373595aa8888631e8a5463986a76b3845346ae6d7fa46e139c1633d418076e
@@ -422,7 +422,7 @@ CHECKSUMS
   rb-inotify (0.11.1) sha256=a0a700441239b0ff18eb65e3866236cd78613d6b9f78fea1f9ac47a85e47be6e
   rbs (4.4.1) sha256=8a2a1d5c601d2e20561d3a9925a9eb8cdca6480fde5b6ed022e4c325cf3c539a
   rdoc (8.2.0) sha256=c5dd59a5bec8d5eb2fda9e1de9fa9613576039ee42eaf73d209e2fb6cc67d70c
-  regexp_parser (2.14.1) sha256=5e75cc27cef496d3fb4a9e7439a7c7e49e0d9cf4e0eaa139e2a47d428b4fcdbb
+  regexp_parser (2.14.2) sha256=a4b88f2b4b13ecdda4d5a508abcb509cf7ae1bb0a9a09c38e6aef2bb160e140b
   reline (0.8.0) sha256=20788797551cb692dfb7a6b7e2b7e4de8560f31ba96c13582b359c5851f59837
   rubocop (1.91.0) sha256=9c82b7bf391c5d7e3798c5b9996e22a1fe3bd7468e351dfdeb96140c058296d0
   rubocop-ast (1.54.0) sha256=11f7cadec54e593e905b1bb78f2b28bdd4b8e13b34cb82fe49c876e3dd5008c1
