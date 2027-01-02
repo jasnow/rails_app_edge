@@ -1,6 +1,6 @@
 GIT
   remote: https://github.com/rails/rails
-  revision: e0ab9a5c5961f05cf576670078cf138cebaa9cbb
+  revision: 5c688a301dc374936f143d706cebf3620df30ff6
   branch: main
   specs:
     actioncable (8.2.0.alpha)
@@ -182,7 +182,7 @@ GEM
       racc (~> 1.4)
     nokogiri (1.20.0-x86_64-linux-gnu)
       racc (~> 1.4)
-    parallel (2.3.1)
+    parallel (2.4.0)
     parser (3.3.14.0)
       ast (~> 2.4.1)
       racc
@@ -398,7 +398,7 @@ CHECKSUMS
   nokogiri (1.20.0-arm64-darwin) sha256=754e5efe015fe36479de7199f6d52d9c4a8fe948307bdb132079bdae74c7a56a
   nokogiri (1.20.0-x86_64-darwin) sha256=c1a2e40200ff7b4537e183afe944ecd175afc4b743cb3e3f1adcb01d7f9f3f79
   nokogiri (1.20.0-x86_64-linux-gnu) sha256=541725837c5a65f43346eb557b2df7b4dbb5f30957c8b8d762fdcb2c1e513f56
-  parallel (2.3.1) sha256=3cec4d2f5dadff562e50599f1f36cab8742e14c346bfc6404fbf645369532bca
+  parallel (2.4.0) sha256=50c46bd8e945ba20f51dc47e3ae0aae87f20b48125dd5752b6183a0e4d00f350
   parser (3.3.14.0) sha256=62f8f76af7b919425ee2d811880e9dcb8011ab40bfd59970dfb583141697e58f
   pastel (0.8.0) sha256=481da9fb7d2f6e6b1a08faf11fa10363172dc40fd47848f096ae21209f805a75
   pp (0.6.4) sha256=dfcb0fce700c41456265922884f9fe195d7fbb0674a3578e6c0f69588e82b570
